@@ -38,7 +38,7 @@ The transferable deliverable is the experiment and registry workflow. Before app
 
 ## Project materials
 
-- [Analysis notebook](fraud_detection_mlflow_EN.ipynb)
+- [English notebook overview](fraud_detection_mlflow_EN.ipynb)
 
 
 Before running the MLflow notebook, supply `MLFLOW_TRACKING_URI`, `MLFLOW_TRACKING_USERNAME`, `MLFLOW_TRACKING_PASSWORD`, `MLFLOW_S3_ENDPOINT_URL`, `AWS_ACCESS_KEY_ID`, and `AWS_SECRET_ACCESS_KEY` through the environment. The published notebook uses no hard-coded connection values.
