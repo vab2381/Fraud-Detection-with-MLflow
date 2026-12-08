@@ -1,6 +1,6 @@
 # Обнаружение мошенничества с MLflow
 
-[English version](README.md) · [**Открыть тетрадку**](fraud_detection_mlflow_RU.ipynb)
+[English version](README.md) · [**Открыть полный анализ**](fraud_detection_mlflow_RU.ipynb)
 
 ## Исходная задача
 

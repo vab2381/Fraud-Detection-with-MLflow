@@ -1,6 +1,6 @@
 # Fraud Detection with MLflow
 
-[Русская версия](README_RU.md) · [**Open the notebook**](fraud_detection_mlflow_EN.ipynb)
+[Русская версия](README_RU.md) · [**Full analysis in Russian**](fraud_detection_mlflow_RU.ipynb) · [English notebook overview](fraud_detection_mlflow_EN.ipynb)
 
 ## Business objective
 
