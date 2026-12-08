@@ -1,6 +1,6 @@
-# Fraud Detection and MLflow Tracking
+# Fraud Detection with MLflow
 
-[Русская версия](README_RU.md)
+[Русская версия](README_RU.md) · [**Open the notebook**](fraud_detection_mlflow_EN.ipynb)
 
 ## Business objective
 
@@ -15,6 +15,10 @@ The registered model is **xgboost_run_3**. The notebook records **F1 = 1.0000** 
 | Three logged training runs | Comparing XGBoost configurations on a common protocol |
 | Model Registry version | Tracing the selected model to its recorded run |
 | Check after loading | Linking the registered version to the recorded final result |
+
+The notebooks include original saved results. Selected outputs that expose individual records or private environment details are omitted.
+
+![Saved model diagnostics from the experiment](results.png)
 
 ## Data and evaluation design
 
@@ -36,6 +40,5 @@ The transferable deliverable is the experiment and registry workflow. Before app
 
 - [Analysis notebook](fraud_detection_mlflow_EN.ipynb)
 
-Public notebooks contain the calculation code. Summary results are reported above. Saved outputs and attachments are omitted from these copies.
 
 Before running the MLflow notebook, supply `MLFLOW_TRACKING_URI`, `MLFLOW_TRACKING_USERNAME`, `MLFLOW_TRACKING_PASSWORD`, `MLFLOW_S3_ENDPOINT_URL`, `AWS_ACCESS_KEY_ID`, and `AWS_SECRET_ACCESS_KEY` through the environment. The published notebook uses no hard-coded connection values.
